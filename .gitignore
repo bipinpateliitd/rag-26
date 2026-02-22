@@ -48,6 +48,19 @@ build/
 .DS_Store
 
 # ======================
+# Node.js / Frontend
+# ======================
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# ======================
+# Large data files
+# ======================
+data/indian_constitution.pdf
+data/SCHEMES.pdf
+
+# ======================
 # Claude / AI assistants
 # ======================
 .claude/
